@@ -14,7 +14,7 @@
 ## 👨‍💻 About Me
 
 - 🔐 Application Security focus: authentication, authorisation, session and API security.
-- 📜 ISO/IEC 27001:2022 Lead Implementer certified
+- 📜 ISO/IEC 27001:2022 Information Security Management Systems (ISMS) Foundation certified
 - 📘 CompTIA Security+ (in progress, target: 2027)
 - 🌍 Open to national and international roles in AppSec, DevSecOps and security engineering.
 
