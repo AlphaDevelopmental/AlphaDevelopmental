@@ -1,49 +1,37 @@
-# Hi, I'm AJANI TAIWO MICHEAL 👋
+# Hi, I'm Ajani Taiwo Micheal 👋
 
-### Application Security | DevSecOps | Cybersecurity Instructor | Software Engineer
+### Application Security Engineer · DevSecOps · Cybersecurity Instructor
 
-I am a Software Engineer and Cybersecurity Professional passionate about building secure applications, identifying vulnerabilities, and integrating security into the software development lifecycle.
+**I find vulnerabilities, teach others to find them, and build the pipelines that catch them automatically.**
 
-My work combines software development, application security research, penetration testing, secure coding, and practical cybersecurity education.
-
-I enjoy understanding how systems work, discovering how they can be compromised, and developing practical solutions to make them more secure.
+- 🔐 **4 public AppSec labs** covering JWT, cookie, CORS/SOP and broken access control, each with a guided attack-and-fix walkthrough.
+- 🛡️ **2 DevSecOps pipelines** with 4 blocking security gates. They document a path traversal that Semgrep missed across three rule configurations.
+- 🤖 **An AI coding agent evaluated across 3 controlled runs**, measuring how context, isolation and human approval change triage reliability.
+- 🎓 **Cybersecurity Instructor at SQI College of ICT**, designing curricula and the labs my students learn on.
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 Cybersecurity Instructor at **SQI College of ICT**, where I design curricula and build hands-on security labs.
-- 🔐 Application Security practitioner focused on authentication, authorisation, session and API security.
-- 🛡️ Building DevSecOps pipelines with blocking security gates and extending that work into Kubernetes.
-- 🤖 Developing skills in AI engineering, agentic systems and LLM application security.
-- 📜 ISO/IEC 27001:2022 Information Security Management Systems Foundation certified.
-- 🌍 Open to national and international opportunities in AppSec, DevSecOps and security engineering.
+- 🔐 Application Security focus: authentication, authorisation, session and API security.
+- 📜 ISO/IEC 27001:2022 Lead Implementer certified
+- 📘 CompTIA Security+ (in progress, target: 2027)
+- 🌍 Open to national and international roles in AppSec, DevSecOps and security engineering.
 
 ---
 
-## 🧭 Four Technical Areas
+## 🛠️ Tools & Proficiency
 
-1. **Application & Product Security**: my core strength, built through labs, testing and teaching.
-2. **DevSecOps, Kubernetes & Cloud-Native Engineering**: CI/CD security gates in practice; Kubernetes in progress.
-3. **AI Engineering & Agentic Systems**: an active learning and development focus.
-4. **Cybersecurity Infrastructure, Automation & Research**: hardening, reconnaissance and vulnerability management.
+**Hands-on**: used in my projects or labs · **Working knowledge**: understood, with limited practical use · **Exploring**: currently learning
 
----
-
-## 🛠️ Technical Tools & Proficiency
-
-**Hands-on**: used in practical projects or labs · **Working Knowledge**: familiar with the tool and its workflows · **Currently Exploring**: actively learning and building practical experience.
-
-| Area                          | Hands-on                                                         | Working Knowledge                                     | Currently Exploring                                                    |
-| ----------------------------- | ---------------------------------------------------------------- | ----------------------------------------------------- | ---------------------------------------------------------------------- |
-| **AppSec**                    | Burp Suite, Semgrep, jwt_tool                                    | OWASP ZAP, Postman, SonarQube, OWASP Dependency-Check | Nuclei                                                                 |
-| **DevSecOps & Cloud-Native**  | Docker, GitHub Actions, Trivy, Gitleaks                          | Syft, Grype                                           | Kubernetes (minikube), Kyverno, Checkov                                |
-| **AI & Agentic Systems**      | AI-assisted development and supervised security-triage workflows | —                                                     | LangChain, LangGraph, Ollama, Hugging Face, Chroma, RAG                |
-| **Infrastructure & Research** | Linux administration, Python, Bash, Nmap, Wireshark              | Lynis, OpenSCAP                                       | Tenable Nessus, Qualys VMDR, Tanium, Greenbone/OpenVAS, Wazuh, Ansible |
+- **AppSec**: Hands-on: Burp Suite, Semgrep, jwt_tool · Working: OWASP ZAP, Postman, SonarQube, Dependency-Check · Exploring: Nuclei
+- **DevSecOps**: Hands-on: Docker, GitHub Actions, Trivy, Gitleaks · Working: Syft, Grype · Exploring: Kubernetes (minikube), Kyverno, Checkov
+- **AI & agents**: Hands-on: Claude Code (supervised AppSec triage) · Exploring: LangChain, LangGraph, Ollama, Hugging Face, Chroma, RAG
+- **Infrastructure**: Hands-on: Linux, Python, Bash, Nmap, Wireshark · Working: Lynis, OpenSCAP · Exploring: Nessus, Qualys VMDR, Tanium, OpenVAS, Wazuh, Ansible
 
 **Languages:** PHP · Python · JavaScript (Node.js/Express) · HTML5 · CSS3 · Shell · MySQL
 
-**Security references and frameworks:** OWASP Top 10 · OWASP API Security Top 10 · OWASP Top 10 for LLM Applications · OWASP Web Security Testing Guide · CIS Benchmarks · ISO/IEC 27001
+**Frameworks & references:** OWASP Top 10 · OWASP API Security Top 10 · OWASP Top 10 for LLM Applications · OWASP WSTG · CIS Benchmarks · ISO/IEC 27001
 
 ---
 
@@ -53,29 +41,26 @@ I enjoy understanding how systems work, discovering how they can be compromised,
 <summary><b>🔐 Application & Product Security</b></summary>
 <br>
 
-| Project                                                                                      | Status                           | Description                                                                                                                                                                                                                                                                                             |
-| -------------------------------------------------------------------------------------------- | -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [JWT Security Lab](https://github.com/AlphaDevelopmental/JWT-security-lab)                   | Public / Completed               | Express lab comparing broken and secure JWT implementations, with a step-by-step attack walkthrough.                                                                                                                                                                                                    |
-| [Cookie Security CTF Lab](https://github.com/AlphaDevelopmental/cookies-CTF_lab)             | Public / Completed               | CTF covering six cookie vulnerabilities, with hashed flags, walkthroughs and secure patterns.                                                                                                                                                                                                           |
-| [CORS & SOP Security Lab](https://github.com/AlphaDevelopmental/CORS-SOP-lab)                | Public / Completed               | Mock banking API demonstrating nine CORS misconfigurations, from origin reflection to Private Network Access.                                                                                                                                                                                           |
-| [Broken Access Control Lab](https://github.com/AlphaDevelopmental/Broken-access-control_lab) | Public / Completed               | Node/Express CTF covering IDOR, vertical privilege escalation, JWT abuse and multi-tenant isolation failures.                                                                                                                                                                                           |
-| [Mini Bank Application](https://github.com/AlphaDevelopmental/mini-bank)                     | Public / Security Review Pending | PHP 8.3+ object-oriented banking application with an admin approval workflow and login rate limiting. A full security review remains pending.                                                                                                                                                           |
-| CyberFloor OAuth/OIDC Security Lab                                                           | Built / Locally Running          | Locally deployed OAuth 2.0 and OpenID Connect training platform using Keycloak, a React frontend, Node.js backend-for-frontend and a protected resource server. Includes PKCE, server-side token handling, security validation modules, instructor controls and automated tests. Not publicly deployed. |
-| Enterprise API Security Testing Lab                                                          | Planned / Research Roadmap       | Planned practical testing lab mapped to the OWASP API Security Top 10 and OWASP Web Security Testing Guide.                                                                                                                                                                                             |
+| Project | Status | What it shows |
+|---|---|---|
+| [JWT Security Lab](https://github.com/AlphaDevelopmental/JWT-security-lab) | ✅ Public | Broken vs. secure JWT handling in Express, with an attack walkthrough. |
+| [Cookie Security CTF Lab](https://github.com/AlphaDevelopmental/cookies-CTF_lab) | ✅ Public | Six cookie vulnerabilities, with hashed flags and secure patterns. |
+| [CORS & SOP Security Lab](https://github.com/AlphaDevelopmental/CORS-SOP-lab) | ✅ Public | Nine CORS misconfigurations, from origin reflection to Private Network Access. |
+| [Broken Access Control Lab](https://github.com/AlphaDevelopmental/Broken-access-control_lab) | ✅ Public | IDOR, privilege escalation, JWT abuse and multi-tenant isolation failures. |
+| CyberFloor OAuth/OIDC Lab | 🔒 Local only | Keycloak, React, a Node.js backend-for-frontend and a resource server. Covers PKCE, server-side tokens and automated tests. |
 
 </details>
 
 <details>
-<summary><b>🐳 DevSecOps, Kubernetes & Cloud-Native Engineering</b></summary>
+<summary><b>🐳 DevSecOps, Kubernetes & Cloud-Native</b></summary>
 <br>
 
-| Project                                                                                               | Status                     | Description                                                                                                                                                             |
-| ----------------------------------------------------------------------------------------------------- | -------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [DevSecOps Security Gate Pipeline](https://github.com/AlphaDevelopmental/devsecops-sast-sca-pipeline) | Public / Completed         | GitHub Actions pipeline with four blocking gates: Gitleaks, Semgrep, Trivy SCA and Trivy image scanning. Includes SHA-pinned Actions and least-privilege tokens.        |
-| [AppSec CI Guardrails](https://github.com/AlphaDevelopmental/appsec-ci-guardrails)                    | Public / Completed         | Applies security gates to a five-route Flask application. Documents a path-traversal finding missed by SAST and demonstrates branch protection with required PR review. |
-| [Dockerized Security Lab](https://github.com/AlphaDevelopmental/security-lab)                         | Public / Completed         | Containerised, intentionally vulnerable web and API applications for controlled security testing practice.                                                              |
-| Kubernetes Security Gate Pipeline                                                                     | In Development             | Local Kubernetes security work involving deliberately misconfigured manifests, minikube, CI manifest scanning and Kyverno admission policies.                           |
-| Kubernetes Hardening & Supply-Chain Security Lab                                                      | Planned / Research Roadmap | Planned work on CIS-aligned cluster hardening, SBOM generation and container image provenance.                                                                          |
+| Project | Status | What it shows |
+|---|---|---|
+| [DevSecOps Security Gate Pipeline](https://github.com/AlphaDevelopmental/devsecops-sast-sca-pipeline) | ✅ Public | Gitleaks, Semgrep and Trivy (SCA and image) as blocking gates, with SHA-pinned Actions and least-privilege tokens. |
+| [AppSec CI Guardrails](https://github.com/AlphaDevelopmental/appsec-ci-guardrails) | ✅ Public | The same gates on a 5-route Flask app. Documents a SAST miss, and enforces branch protection with required PR review. |
+| [Dockerized Security Lab](https://github.com/AlphaDevelopmental/security-lab) | ✅ Public | Containerised vulnerable web and API apps for controlled testing. |
+| Kubernetes Security Gate Pipeline | 🚧 In development | Misconfigured manifests on minikube, scanned in CI and blocked by Kyverno admission policies. |
 
 </details>
 
@@ -83,51 +68,65 @@ I enjoy understanding how systems work, discovering how they can be compromised,
 <summary><b>🤖 AI Engineering & Agentic Systems</b></summary>
 <br>
 
-| Project                                                                                | Status                     | Description                                                                                                                                                                                               |
-| -------------------------------------------------------------------------------------- | -------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [AppSec Triage Capstone](https://github.com/AlphaDevelopmental/appsec-triage-capstone) | Public / Completed         | Evaluates an AI coding agent for AppSec finding triage against a defined policy and remediation workflows. Compares how context, instructions, workspace isolation and human approval affect reliability. |
-| RAG & Enterprise Knowledge Assistant                                                   | Planned / Research Roadmap | Planned Retrieval-Augmented Generation system for searching security documentation using a local vector store.                                                                                            |
-| AI & LLM Application Security Lab                                                      | Planned / Research Roadmap | Planned practical study of prompt injection, insecure tool use and Model Context Protocol (MCP) risks, mapped to OWASP guidance.                                                                          |
-| Multi-Agent Systems & Agent Security Lab                                               | Planned / Research Roadmap | Planned exploration of agent orchestration, controlled tool execution and human-in-the-loop security controls.                                                                                            |
+| Project | Status | What it shows |
+|---|---|---|
+| [AppSec Triage Capstone](https://github.com/AlphaDevelopmental/appsec-triage-capstone) | ✅ Public | An AI coding agent triaging SAST findings against a policy, compared across 3 runs for accuracy, evidence quality and human-approval safeguards. |
 
 </details>
 
 <details>
-<summary><b>🧰 Cybersecurity Infrastructure, Automation & Research</b></summary>
+<summary><b>🧰 Infrastructure, Automation & Research</b></summary>
 <br>
 
-| Project                                                                                      | Status                             | Description                                                                                                                                                                                                                                                                                                                                            |
-| -------------------------------------------------------------------------------------------- | ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Ubuntu Enterprise System Hardening                                                           | In Development                     | Enterprise-oriented Ubuntu hardening manual, practical labs, checklists and validation workflows. Currently being adapted and validated against Ubuntu 26.04, with CIS-aligned controls and tools such as Lynis and OpenSCAP.                                                                                                                                                   |
-| [OSIRIS Intelligence Recon](https://github.com/AlphaDevelopmental/osiris-intelligence-recon) | Public / Completed                 | Python reconnaissance and threat-intelligence tool combining DNS, certificate transparency, subdomain, IP and threat-feed data into correlated reports.                                                                                                                                                                                                |
-| AlphaDev Network Guardian                                                                    | In Development — Working Prototype | Python-based network monitoring prototype integrating Starlink router and dish diagnostics through the local gRPC API with internet latency, packet-loss, DNS and HTTPS performance measurements. Collects timestamped JSON telemetry. Persistent storage, historical analytics, alerting and AI-assisted diagnostics remain future development areas. |
-| Vulnerability Management Lab                                                                 | Planned / Research Roadmap         | Planned lab covering asset discovery, scanning, validation, risk prioritisation, remediation, rescanning and reporting.                                                                                                                                                                                                                                |
-| Security Monitoring & Incident Response Lab                                                  | Planned / Research Roadmap         | Planned Wazuh-based monitoring, log analysis and incident investigation environment.                                                                                                                                                                                                                                                                   |
+| Project | Status | What it shows |
+|---|---|---|
+| [OSIRIS Intelligence Recon](https://github.com/AlphaDevelopmental/osiris-intelligence-recon) | ✅ Public | Python recon and threat intel that correlates DNS, certificate transparency, subdomain, IP and threat-feed data into reports. |
+| AlphaDev Network Guardian | 🚧 In development | Working prototype combining Starlink gRPC diagnostics with latency, packet-loss, DNS and HTTPS checks, saved as timestamped JSON. Alerting and historical analytics are not built yet. |
+| Ubuntu Enterprise System Hardening | 🚧 In development | Hardening manual, labs, checklists and validation scripts, being adapted and validated against Ubuntu 26.04 with CIS-aligned controls. |
+
+</details>
+
+🗺️ Roadmap (not yet built): Enterprise API Security Testing Lab · Kubernetes Hardening & Supply-Chain Lab · RAG Security Knowledge Assistant · AI/LLM & Agent Security Lab · Vulnerability Management Lab (discovery → scan → validate → prioritise → remediate → rescan → report) · Wazuh Monitoring & Incident Response Lab
+
+### 🧪 Under Security Review
+
+- [Mini Bank Application](https://github.com/AlphaDevelopmental/mini-bank): PHP 8.3+ banking app with admin approvals and login rate limiting. A full security review is in progress.
+
+<details>
+<summary><b>📂 More public repositories</b></summary>
+<br>
+
+**Security labs & teaching material**
+- [Role-Based Access Control Lab](https://github.com/AlphaDevelopmental/Role-base-access-control): Node.js lab demonstrating an RBAC vulnerability.
+- [HTTP Header CTF](https://github.com/AlphaDevelopmental/http-header-project): CTF teaching HTTP methods, headers and authentication.
+- [Vulnerable Ticketing System](https://github.com/AlphaDevelopmental/Ticketing_System): intentionally vulnerable PHP app for testing practice.
+- [HTML Injection Lab](https://github.com/AlphaDevelopmental/html_injection_vuln): types of HTML injection and how to prevent them.
+- [XSS Basics Lab](https://github.com/AlphaDevelopmental/lab-sss-example): introductory cross-site scripting demonstration.
+- [Password Cracking Lab](https://github.com/AlphaDevelopmental/password-cracking-lab): password security analysis with John the Ripper in an isolated VirtualBox lab.
+- [PortSwigger Lab Breakdowns](https://github.com/AlphaDevelopmental/portswigger-security-labs): notes on PortSwigger access-control and authentication labs.
+
+**Recon tooling**
+- [Bug Bounty Dorking Tool](https://github.com/AlphaDevelopmental/bug-bounty-dorking-tool): Google dork generator with a web interface and practice labs.
+- [Cyber Resolvers](https://github.com/AlphaDevelopmental/cyber_resolvers): subdomain enumeration and IP-to-hostname resolution.
+
+**Cloud (Azure)**
+- [Azure Free-Tier Setup](https://github.com/AlphaDevelopmental/azure-free-tier-setup) · [Azure VM ARM Template](https://github.com/AlphaDevelopmental/azure-vm-arm-template) (IaC) · [Azure Governance & RBAC](https://github.com/AlphaDevelopmental/azure-governance-rbac) · [Azure Cloud Governance](https://github.com/AlphaDevelopmental/azure-cloud-governance) · [Azure vs AWS Cost Comparison](https://github.com/AlphaDevelopmental/azure-vs-aws-cost-comparison)
+
+**Teaching repositories**
+- [SQI PHP & MySQL, September 2025 cohort](https://github.com/AlphaDevelopmental/SQI_PHP_2025_SEPT_COHORT) · [Lecture files](https://github.com/AlphaDevelopmental/lecture-dir)
 
 </details>
 
 ---
 
-## 📚 Current Learning & Development Focus
+## 📚 Currently Learning
 
-- Enterprise vulnerability management and vulnerability assessment workflows.
-- Kubernetes, cloud-native and container security.
-- DevSecOps, CI/CD and software supply-chain security.
-- AI agent engineering, RAG and LLM/agentic application security.
-- Ubuntu enterprise system hardening and Python security automation.
-
----
-
-## 🎯 Professional Interests
-
-Application Security · Product Security · Secure Software Development · Penetration Testing · Vulnerability Management · DevSecOps · Cloud-Native Security · Security Automation & Research · Cybersecurity Education
+Enterprise vulnerability management · Kubernetes and container security · Software supply-chain security · AI agents, RAG and LLM security · Python security automation
 
 ---
 
 ## 🤝 Let's Connect
 
-- 🌐 Website: [alphadevelopmental.github.io](https://alphadevelopmental.github.io/)
-- 💼 LinkedIn: [taiwomichealajani](https://www.linkedin.com/in/taiwomichealajani/)
-- 🐙 GitHub: [@AlphaDevelopmental](https://github.com/AlphaDevelopmental)
+🌐 [Website](https://alphadevelopmental.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/taiwomichealajani) · 🐙 [GitHub](https://github.com/AlphaDevelopmental)
 
 **Build securely. Test continuously. Think like an attacker. Defend like an engineer.**
